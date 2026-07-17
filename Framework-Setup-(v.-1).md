@@ -30,7 +30,7 @@ public class ExampleMod {
 
 ## Custom Settings
 
-Pigeon Core features an abstract `Settings` architecture (`software.hacker_E303.pigeon_core.common.Settings`) that allows you to finely tune framework features, module configurations, and mechanics for your mod.
+Pigeon Core features an abstract `Settings` architecture that allows you to finely tune framework features, module configurations, and mechanics for your mod.
 
 When you pass a custom configuration instead of `null`, you must extend the `Settings` class and override its four core abstract sub-providers:
 * `pigeItemServer()` — Manages internal canned item properties.
