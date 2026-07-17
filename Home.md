@@ -17,14 +17,14 @@ The table below details the current compatibility matrix for Pigeon Core. Ensure
 
 * 📁 **Forge (1.20.1)**
     * 📁 **Initialization**
-        * [[Framework Setup]]
-        * [[Auto Registration]]
-        * [[Cross Mod Compatibility]]
+        * [[Framework Setup (v. 1)]]
+        * [[Auto Registration (v. 1)]]
+        * [[Cross Mod Compatibility (v. 1)]]
     * 📁 **Elements** *(Standard Framework Components)*
-        * [[GUIs]]
-        * [[Items]]
-        * [[Blocks]]
-        * [[Entities]]
+        * [[GUIs (v. 1)]]
+        * [[Items (v. 1)]]
+        * [[Blocks (v. 1)]]
+        * [[Entities (v. 1)]]
     * 📁 **Geo Elements** *(GeckoLib 4.8.2 Required)*
-        * [[Geo Entities]]
-        * [[Gun Mechanics]]
+        * [[Geo Entities (v. 1)]]
+        * [[Gun Mechanics (v. 1)]]
