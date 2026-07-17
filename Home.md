@@ -22,14 +22,14 @@ Explore the framework architecture and feature modules for Forge 1.20.1. Click o
 
 * 📁 **Forge (1.20.1)**
     * 📁 **Initialization**
-        * [[Installation & Setup]]
+        * [[Framework Setup]]
         * [[Auto Registration]]
         * [[Cross Mod Compatibility]]
-    * 📁 **Geo Elements** *(GeckoLib 4+ Required)*
-        * [[GeckoLib 4 Integration]]
-        * [[Gun Mechanics]] *(Strictly depends on GeckoLib)*
     * 📁 **Elements** *(Standard Framework Components)*
-        * [[Blocks & Items]]
-        * [[GUIs & Overlays]]
-        * [[Factions System]]
-        * [[Vehicle Framework]]
+        * [[GUIs]]
+        * [[Items]]
+        * [[Blocks]]
+        * [[Entities]]
+    * 📁 **Geo Elements** *(GeckoLib 4.8.2 Required)*
+        * [[Geo Entities]]
+        * [[Gun Mechanics]]
