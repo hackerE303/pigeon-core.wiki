@@ -1,7 +1,5 @@
 Pigeon Core introduces a decoupled, class-driven registration paradigm that completely removes the need for managing bloated registry holder classes or manual `DeferredRegister` hooks. Instead of storing instances in static fields, you annotate your custom content classes directly. The framework automatically instantiates, maps, and binds them to the game registry.
 
-Once registered, content can be safely retrieved globally from any part of your codebase using central framework utility queries.
-
 ## Architecture
 
 * **Annotation-Driven ID Binding:** You pass your desired registry name directly as a string parameter inside the `@AutoRegister("your_registry_id")` annotation.
