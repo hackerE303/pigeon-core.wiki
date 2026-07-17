@@ -18,24 +18,18 @@ The table below details the current compatibility matrix for Pigeon Core. Ensure
 
 ---
 
+Explore the framework architecture and feature modules for Forge 1.20.1. Click on any topic to jump directly to its documentation page:
 
-└─ 📁 **Minecraft 1.20.1**
-   ├─ 📁 **Forge** *(Active Development)*
-   │  ├─ 📄 [[Installation & Setup]]
-   │  │
-   │  ├─ 📁 **Core Architecture**
-   │  │  ├─ 📄 [[Auto Registration]]
-   │  │  └─ 📄 [[Cross Mod Compatibility]]
-   │  │
-   │  ├─ 📁 **Feature Modules**
-   │  │  ├─ 📄 [[Blocks & Items]]
-   │  │  ├─ 📄 [[GUIs & Overlays]]
-   │  │  ├─ 📄 [[Factions System]]
-   │  │  ├─ 📄 [[Vehicle Framework]]
-   │  │  └─ 📄 [[Gun Mechanics]]
-   │  │
-   │  └─ 📁 **Third-Party Ecosystem**
-   │     └─ 📄 [[GeckoLib 4 Integration]]
-   │
-   └─ 📁 **NeoForge** *(Planned)*
-      └─ 🚏 *Documentation will be initialized upon loader migration.*
+* 📁 **Forge (1.20.1)**
+    * 📁 **Initialization**
+        * [[Installation & Setup]]
+        * [[Auto Registration]]
+        * [[Cross Mod Compatibility]]
+    * 📁 **Geo Elements** *(GeckoLib 4+ Required)*
+        * [[GeckoLib 4 Integration]]
+        * [[Gun Mechanics]] *(Strictly depends on GeckoLib)*
+    * 📁 **Elements** *(Standard Framework Components)*
+        * [[Blocks & Items]]
+        * [[GUIs & Overlays]]
+        * [[Factions System]]
+        * [[Vehicle Framework]]
