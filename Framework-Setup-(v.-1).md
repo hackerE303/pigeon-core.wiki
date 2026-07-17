@@ -22,7 +22,7 @@ public class ExampleMod {
         // Retrieve the Mod Event Bus from Forge
         IEventBus bus = FMLJavaModLoadingContext.get().getModEventBus();
 
-        // Bootstrapping Pigeon Core with default configuration (null)
+        // Bootstrapping Pigeon Core with default settings (null)
         PigeonCore.init(bus, null, MODID);
     }
 }
