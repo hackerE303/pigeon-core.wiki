@@ -12,7 +12,7 @@ The table below details the current compatibility matrix for Pigeon Core. Ensure
 
 | Minecraft Version | Mod Loader | Minimum Loader Baseline | Framework Version | Status |
 | :--- | :--- | :--- | :--- | :--- |
-| **1.20.1** | Forge | `47.3.0`+ | `1.0.0-Snapshot` | 🟢 Active / Alpha Testing |
+| **1.20.1** | Forge | `47.3.0`+ | `1.0.0-Snapshot` | 🟢 Working On / Alpha Testing |
 | **1.20.1** | NeoForge | *TBD* | `Pending` | 🟡 Planned (Post-Stability) |
 
 > ⚠️ **Future Porting Roadmap**
