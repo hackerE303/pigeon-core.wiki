@@ -28,7 +28,7 @@ public class ExampleMod {
 }
 ```
 
-## 🛠️ Advanced Configuration: Custom Settings
+## Custom Settings
 
 Pigeon Core features an abstract `Settings` architecture (`software.hacker_E303.pigeon_core.common.Settings`) that allows you to finely tune framework features, module configurations, and mechanics for your mod.
 
