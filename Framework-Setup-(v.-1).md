@@ -30,9 +30,7 @@ public class ExampleMod {
 
 ## Custom Settings
 
-Pigeon Core features an abstract `Settings` architecture that allows you to finely tune framework features, module configurations, and mechanics for your mod.
-
-When you pass a custom configuration instead of `null`, you must extend the `Settings` class and override its four core abstract sub-providers:
+Pigeon Core features an abstract `Settings` architecture that allows you to finely tune framework features, module configurations, and mechanics for your mod. When you pass a custom configuration instead of `null`, you must extend the `Settings` class and override its four core abstract sub-providers:
 * `pigeItemServer()` — Manages internal canned item properties.
 * `turretServer()` — Configures registry keys for turret ammunition, fuel, and upgrades.
 * `gunClient()` — Controls client-side weapon behavior (e.g., overlay visibility and audio feedback).
