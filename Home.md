@@ -18,9 +18,6 @@ The table below details the current compatibility matrix for Pigeon Core. Ensure
 
 ---
 
-## 🌳 Documentation Tree & Navigation
-
-Select your target version and loader below to navigate to the specific module documentation, API references, and implementation guides:
 
 └─ 📁 **Minecraft 1.20.1**
    ├─ 📁 **Forge** *(Active Development)*
