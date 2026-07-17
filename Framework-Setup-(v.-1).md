@@ -26,6 +26,7 @@ public class ExampleMod {
         PigeonCore.init(bus, null, MODID);
     }
 }
+```
 
 ## 🛠️ Advanced Configuration: Custom Settings
 
