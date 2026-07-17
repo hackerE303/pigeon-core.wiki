@@ -4,7 +4,7 @@ To begin using Pigeon Core, you must bootstrap the framework inside your main mo
 
 
 No extra annotations are required; you only need to invoke the initialization method inside your mod's main constructor.
-The core needs to know which mods are implementing it thanks to the PigeonCore.init() method. This takes the EventBus, Settings, and MODID as parameters. Here is a standard implementation example:
+The core needs to know which mods are implementing it thanks to the *PigeonCore.init()* method. This takes the IEventBus, Settings, and String as parameters. Here is a standard implementation example:
 
 ```java
 package com.examplemod;
