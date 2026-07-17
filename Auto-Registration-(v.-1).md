@@ -9,20 +9,13 @@ Once registered, content can be safely retrieved globally from any part of your 
 
 ## 📝 Implementation Guide
 
-### 1. Creating and Registering an Item
-
 To register a custom item, simply extend your desired base item class and apply the `@AutoRegister` annotation at the class level, specifying its registry path name.
 
 ```java
-package com.examplemod.item;
+package com.examplemod.elements;
 
-import net.minecraft.world.item.Item;
 import software.hacker_E303.pigeon_core.main.AutoRegister;
 
 @AutoRegister("pigeon_feather") // Automatically registered as 'yourmodid:pigeon_feather'
-public class PigeItemTest extends Item {
-
-    public PigeItemTest() {
-        super(new Item.Properties());
-    }
+public class TestElement extends ... {
 }
