@@ -36,10 +36,6 @@ Pigeon Core features an abstract `Settings` architecture that allows you to fine
 * `gunClient()` — Controls client-side weapon behavior (e.g., overlay visibility and audio feedback).
 * `gunServer()` — Enforces server-side physics and integrity validation (e.g., item durability and player recoil vectors).
 
-### 1. Creating a Custom Settings Implementation
-
-To customize behaviors, create a class extending `Settings` and override the specific nested server/client methods you want to change:
-
 ```java
 package com.examplemod.common;
 
