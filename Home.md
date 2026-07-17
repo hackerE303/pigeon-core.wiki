@@ -15,3 +15,30 @@ The table below details the current compatibility matrix for Pigeon Core. Ensure
 
 > ⚠️ **Future Porting Roadmap**
 > Back-porting to older Minecraft versions (such as 1.19.2 or 1.18.2) is strictly **not planned**. Development resources are fully committed to stabilizing the 1.20.1 Forge ecosystem before expanding native support to NeoForge.
+
+---
+
+## 🌳 Documentation Tree & Navigation
+
+Select your target version and loader below to navigate to the specific module documentation, API references, and implementation guides:
+
+└─ 📁 **Minecraft 1.20.1**
+   ├─ 📁 **Forge** *(Active Development)*
+   │  ├─ 📄 [[Installation & Setup]]
+   │  │
+   │  ├─ 📁 **Core Architecture**
+   │  │  ├─ 📄 [[Auto Registration]]
+   │  │  └─ 📄 [[Cross Mod Compatibility]]
+   │  │
+   │  ├─ 📁 **Feature Modules**
+   │  │  ├─ 📄 [[Blocks & Items]]
+   │  │  ├─ 📄 [[GUIs & Overlays]]
+   │  │  ├─ 📄 [[Factions System]]
+   │  │  ├─ 📄 [[Vehicle Framework]]
+   │  │  └─ 📄 [[Gun Mechanics]]
+   │  │
+   │  └─ 📁 **Third-Party Ecosystem**
+   │     └─ 📄 [[GeckoLib 4 Integration]]
+   │
+   └─ 📁 **NeoForge** *(Planned)*
+      └─ 🚏 *Documentation will be initialized upon loader migration.*
