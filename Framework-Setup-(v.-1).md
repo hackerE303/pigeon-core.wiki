@@ -80,7 +80,7 @@ public class ExampleModSettings extends Settings {
         return new GunClient() {
             @Override
             public boolean animationNoise() {
-                return false; // Disables screen/animation noise on the client
+                return false; // Disables the holding noise
             }
         };
     }
