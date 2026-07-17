@@ -4,10 +4,7 @@ No extra custom class annotations are required; you only need to invoke the init
 
 ## First Step
 
-The core needs to know which mods are implementing it thanks to the PigeonCore.init() method.
-This takes the EventBus, Settings, and MODID as parameters.
-
-Here is a standard implementation example:
+The core needs to know which mods are implementing it thanks to the PigeonCore.init() method. This takes the EventBus, Settings, and MODID as parameters. Here is a standard implementation example:
 
 ```java
 package com.examplemod;
