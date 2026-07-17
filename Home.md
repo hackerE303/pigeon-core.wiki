@@ -1,6 +1,6 @@
-Welcome to the Pigeon Core wiki!
+## Introduction
 
-# Minecraft & Loader Versions
+Welcome to the Pigeon Core wiki!
 
 Pigeon Core is architectural middleware designed for high-performance Minecraft mod development, prioritizing deep cross-mod integration and automated system registrations. To maintain maximum internal stability and robust API behavior, the framework targets specific environment baselines rather than wide, volatile version ranges. This documentation outlines the officially supported game versions, underlying mod loaders, and current development cycles. Developers should align their development environments with these exact specifications to guarantee feature compatibility and avoid runtime registry conflicts.
 
