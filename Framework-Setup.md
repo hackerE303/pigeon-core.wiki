@@ -1,5 +1,3 @@
-# Framework Setup
-
 To begin using Pigeon Core, you must bootstrap the framework inside your main mod class during the early initialization phase. Pigeon Core hooks into the Forge Mod Event Bus to automate registrations and coordinate cross-mod compatibility mechanisms smoothly.
 
 No extra custom class annotations are required; you only need to invoke the initialization method inside your mod's main constructor.
