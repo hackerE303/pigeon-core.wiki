@@ -9,7 +9,7 @@ Once registered, content can be safely retrieved globally from any part of your 
 
 ## 📝 Implementation Guide
 
-To register a custom item, simply extend your desired base item class and apply the `@AutoRegister` annotation at the class level, specifying its registry path name.
+To register something, simply extend your desired element and apply the `@AutoRegister` annotation at the class level, specifying its registry path name. Here is an example:
 
 ```java
 package com.examplemod.elements;
