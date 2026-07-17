@@ -11,10 +11,6 @@ Here is a standard implementation example:
 ```java
 package com.examplemod;
 
-import net.minecraftforge.common.MinecraftForge;
-import net.minecraftforge.eventbus.api.IEventBus;
-import net.minecraftforge.fml.common.Mod;
-import net.minecraftforge.fml.javafmlmod.FMLJavaModLoadingContext;
 import software.hacker_E303.pigeon_core.PigeonCore;
 
 @Mod(ExampleMod.MODID)
