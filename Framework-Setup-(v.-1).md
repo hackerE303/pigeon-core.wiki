@@ -2,9 +2,9 @@ To begin using Pigeon Core, you must bootstrap the framework inside your main mo
 
 No extra custom class annotations are required; you only need to invoke the initialization method inside your mod's main constructor.
 
-## Basic Initialization
+## First Step
 
-The quickest way to start is by passing the Forge Mod Event Bus, a `null` configuration parameter (which applies the default framework behaviors), and your unique `MODID`.
+The core needs to know which mods are implementing it thanks to the PigeonCore.init() method. This takes the EventBus, Settings, and MODID as parameters.
 
 Here is a standard implementation example:
 
