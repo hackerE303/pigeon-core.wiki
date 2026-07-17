@@ -15,6 +15,8 @@ The table below details the current compatibility matrix for Pigeon Core. Ensure
 > ⚠️ **Future Porting Roadmap**
 > Back-porting to older Minecraft versions (such as 1.19.2 or 1.18.2) is strictly **not planned**. Development resources are fully committed to stabilizing the 1.20.1 Forge ecosystem before expanding native support to NeoForge.
 
+## Framework Versions
+
 * 📁 **Forge (1.20.1)**
     * 📁 **Initialization**
         * [[Framework Setup (v. 1)]]
