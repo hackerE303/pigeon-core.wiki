@@ -22,8 +22,8 @@ The table below details the current compatibility matrix for Pigeon Core. Ensure
     - [Auto Registration (v. 1)](Auto-Registration)
     - [Cross Mod Compatibility (v. 1)](Cross-Mod-Compatibility)
   - 📁 **Elements** *(Standard Components)*
-    - [GUIs (v. 1)](GUIs)
-    - [Mobs (v. 1)](Mobs)
-    - [Items (v. 1)](Items)
-    - [Configs (v. 1)](Configs)
-    - [Resources (v. 1)](Resources)
+    - [GUIs (v. 1)](GUIs (v. 1))
+    - [Mobs (v. 1)](Mobs (v. 1))
+    - [Items (v. 1)](Items (v. 1))
+    - [Configs (v. 1)](Configs (v. 1))
+    - [Resources (v. 1)](Resources (v. 1))
