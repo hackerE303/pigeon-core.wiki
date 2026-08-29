@@ -14,7 +14,7 @@ package com.examplemod.elements;
 
 import software.hacker_E303.pigeon_core.main.AutoRegister;
 
-@AutoRegister("pigeon_feather") // Automatically registered as 'yourmodid:pigeon_feather'
-public class YourElement extends ... {
+@AutoRegister("pigeon_feather") // Automatically registered as 'examplemodid:pigeon_feather'
+public class ExampleElement extends ... {
 }
 ```
