@@ -20,7 +20,7 @@ The table below details the current compatibility matrix for Pigeon Core. Ensure
   - 📁 **Initialization**
     - [Framework Setup (v. 1)](Framework-Setup)
     - [Auto Registration (v. 1)](Auto-Registration)
-    - [Cross Mod Compatibility (v. 1)](Cross-Mod-Compatibility)
+    - [Cross Mod Compatibility (v. 1)](Cross-Mod-Compatibility-(v.-1))
   - 📁 **Elements** *(Standard Components)*
     - [GUIs (v. 1)](GUIs-(v.-1))
     - [Mobs (v. 1)](Mobs-(v.-1))
