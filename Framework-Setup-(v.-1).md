@@ -1,7 +1,37 @@
-To begin using Pigeon Core, you must bootstrap the framework inside your main mod class during the early initialization phase. Pigeon Core hooks into the Forge Mod Event Bus to automate registrations and coordinate cross-mod compatibility mechanisms smoothly.
-
 ## First Step
 
+Add the dependency to your build.gradle:
+
+```
+repositories {
+    maven {
+        url = "https://maven.pkg.github.com/hackerE303/pigeon-core"
+        credentials {
+            username = System.getenv("GITHUB_USERNAME")
+            password = System.getenv("GITHUB_TOKEN")
+        }
+    }
+}
+
+dependencies {
+    api 'software.hacker_E303:pigeon_core:1.0.0-forge-1.20.1'
+}
+
+```
+Add the dependency to your mod.toml file:
+
+```
+[[dependencies.example_mod]] 
+    modId="pigeon_core"
+    mandatory=true
+    versionRange="[1.0.0,)"
+    ordering="AFTER"
+    side="BOTH"
+```
+
+Then, to begin using Pigeon Core, you must bootstrap the framework inside your main mod class during the early initialization phase. Pigeon Core hooks into the Forge Mod Event Bus to automate registrations and coordinate cross-mod compatibility.
+
+## Example
 
 No extra annotations are required; you only need to invoke the initialization method inside your mod's main constructor.
 This takes the IEventBus, Settings class, and String as parameters. Here is a standard implementation example:
@@ -94,3 +124,37 @@ public class ExampleModSettings extends Settings {
         };
     }
 }
+```
+
+## Resource Directory Structure
+
+To ensure that Pigeon Core can properly locate and load your mod's assets (textures, sounds, models, and animations), you must structure your `resources` folder (`src/main/resources/assets/<modid>/`) according to the framework's internal locator system defined in the `Path` utility:
+
+```text
+src/main/resources/assets/<modid>/
+├── animations/
+│   ├── entities/        # *.animation.json
+│   ├── guns/            # *.animation.json
+│   └── vehicles/        # *.animation.json
+├── geo/
+│   ├── entities/        # *.geo.json
+│   ├── guns/            # *.geo.json
+│   └── vehicles/        # *.geo.json
+├── models/
+│   ├── block/           # *.json
+│   ├── guis/            # *.json
+│   └── items/           # *.json
+├── sounds/
+│   ├── guns/            # *.ogg
+│   ├── misc/            # *.ogg
+│   └── turrets/         # *.ogg
+└── textures/
+    ├── blocks/          # *.png
+    ├── entities/        # texture_*.png (requires 'texture_' prefix)
+    ├── guns/            # texture_*.png (requires 'texture_' prefix)
+    ├── guis/            # *.png
+    ├── items/           # *.png
+    ├── misc/            # *.png
+    ├── particles/       # *.png
+    ├── turrets/         # *.png
+    └── vehicles/        # *.png
