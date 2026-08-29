@@ -18,7 +18,7 @@ The table below details the current compatibility matrix for Pigeon Core. Ensure
 
 - 📁 **Forge (1.20.1)**
   - 📁 **Initialization**
-    - [Framework Setup (v. 1)](Framework-Setup)
+    - [Framework Setup (v. 1)](Framework-Setup-(v.-1))
     - [Auto Registration (v. 1)](Auto-Registration-(v.-1))
     - [Cross Mod Compatibility (v. 1)](Cross-Mod-Compatibility-(v.-1))
   - 📁 **Elements** *(Standard Components)*
