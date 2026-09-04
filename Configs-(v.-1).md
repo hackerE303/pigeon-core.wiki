@@ -70,7 +70,7 @@ Specifies properties that run on the both sides.
 Creates an interior layer in the config layout tree.
 
 * `add(String key, Class<T> type, T defaultValue, T min, T max)`:
-Appends a variable to the active configuration path.
+Appends a variable to the configuration path.
 
 1. `key`: The parameter label string (this is taken from your lang file as config.<modid>.<pigeid>.<key>).
 2. `type`: `Integer.class`, `Double.class`, `Float.class`, `Boolean.class`, `String.class`, `List.class` or `Item.class`.
