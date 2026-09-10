@@ -276,7 +276,7 @@ public void addCustomGoals() {
 
 ## ETurretModel
 
-`ETurretModel` extends `AnimatableEMobModel`. Your custom model class needs to fulfill the requirements of `AnimatableEMobModel`. You must also register your inherited `body`, `head`, and `cannon` parts into `ANIMATABLE_PARTS`.
+`ETurretModel` extends `AnimatableEMobModel`. Your custom model class needs to fulfill the requirements of `AnimatableEMobModel`. You must also create the `Body`, `Head`, and `Cannon` bones on your model.
 
 ```java
 package com.examplemod.client.model;
