@@ -307,7 +307,7 @@ public class ExampleTurretModel extends ETurretModel<YourTurret> {
     // bodyParts() and createBodyLayer() follow standard vanilla/Forge practices...
 }
 ```
-These are the inheritable parts:
+These are the hereditary parts:
 * **`body`:** Remains completely static, acting as the fixed base of the structure.
 * **`head`:** Dynamically handles the horizontal rotation (**Yaw**), allowing a full 360-degree tracking field.
 * **`cannon`:** Dynamically handles the vertical rotation (**Pitch**), allowing the barrel to tilt up and down.
