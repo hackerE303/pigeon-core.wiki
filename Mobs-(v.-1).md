@@ -298,11 +298,6 @@ public class ExampleTurretModel extends ETurretModel<YourTurret> {
         this.ANIMATABLE_PARTS.register("example", your_bone)...
     }
 
-    @Override
-    public AnimatableParts getAnimableParts() {
-        return this.ANIMATABLE_PARTS;
-    }
-
     // bodyParts() and createBodyLayer() follow standard vanilla/Forge practices...
 }
 ```
