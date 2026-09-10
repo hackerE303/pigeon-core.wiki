@@ -167,8 +167,8 @@ public class ExampleMobModel extends AnimatableEMobModel<YourAnimatedMob> {
 }
 ```
 These are the hereditary parts (include them on your java model):
-* **`body`:** The base of the model. The head is attached to it.
-* **`head`:** Is connected to the body and rotates based on the entity `pitch` and `yaw`.
+* **`Body`:** The base of the model. The head is attached to it.
+* **`Head`:** Is connected to the body and rotates based on the entity `pitch` and `yaw`.
 
 # ETurret
 
@@ -307,8 +307,8 @@ public class ExampleTurretModel extends ETurretModel<YourTurret> {
 }
 ```
 These are the hereditary parts (include them on your java model):
-* **`body`:** Remains completely static, acting as the fixed base of the structure.
-* **`head`:** Dynamically handles the horizontal rotation (**Yaw**), allowing a full 360-degree tracking field.
-* **`cannon`:** Dynamically handles the vertical rotation (**Pitch**), allowing the barrel to tilt up and down.
+* **`Body`:** Remains completely static, acting as the fixed base of the structure.
+* **`Head`:** Dynamically handles the horizontal rotation (**Yaw**), allowing a full 360-degree tracking field.
+* **`Cannon`:** Dynamically handles the vertical rotation (**Pitch**), allowing the barrel to tilt up and down.
 
 Together, these parts transform the stationary entity into a responsive turret capable of seamless tracking. While tracking and traversing, the framework automatically triggers mechanical movement sounds, which can be overridden.
