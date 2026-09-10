@@ -163,14 +163,13 @@ public class ExampleMobModel extends AnimatableEMobModel<YourAnimatedMob> {
         this.ANIMATABLE_PARTS.register.register("example", your_bone);
     }
 
-    @Override
-    public AnimatableParts getAnimableParts() {
-        return this.ANIMATABLE_PARTS;
-    }
-
-    // bodyParts() and createBodyLayer() follow standard vanilla/Forge practices...
+    // createBodyLayer() follow standard vanilla/Forge practices...
 }
 ```
+These are the hereditary parts (include them on your java model):
+* **`body`:** The base of the model. The head is attached to it.
+* **`head`:** Is connected to the body and rotates based on the entity `pitch` and `yaw`.
+
 # ETurret
 
 `ETurret` extends `AnimatableEMob` and serves as the base abstraction for stationary or automated defensive structures. It introduces built-in mechanics for target acquisition, ammunition management, and fire-rate handling through dedicated lifestyle methods like `handleShoot()` and `getBullet()`.
