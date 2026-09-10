@@ -150,8 +150,6 @@ public class ExampleMobModel extends AnimatableEMobModel<YourAnimatedMob> {
     private final ModelPart exampleLeftLeg;
     private final ModelPart exampleRightLeg;
 
-    private final AnimatableParts ANIMATABLE_PARTS;
-
     public ExampleMobModel(ModelPart root) {
         super(root);
         
@@ -162,10 +160,7 @@ public class ExampleMobModel extends AnimatableEMobModel<YourAnimatedMob> {
 
         // Register parts to expose them directly to the animation engine
         // The identifiers must exactly match the names of your bones in the animation data
-        this.ANIMATABLE_PARTS = new AnimatableParts() 
-            .register("Torso", this.exampleTorso)
-            .register("LeftLeg", this.exampleLeftLeg)
-            .register("RightLeg", this.exampleRightLeg);
+        this.ANIMATABLE_PARTS.register.register("example", your_bone);
     }
 
     @Override
@@ -296,17 +291,12 @@ public class ExampleTurretModel extends ETurretModel<YourTurret> {
     public static final ModelLayerLocation LAYER_LOCATION =
         new ModelLayerLocation(Location.create(Path.NONE, "example_turret").from("modid"), "main");
 
-    private final AnimatableParts ANIMATABLE_PARTS;
-
     public ExampleTurretModel(ModelPart root) {
         super(root);
 
         // Register parts to expose them directly to the animation engine
-        // The identifiers must exactly match the names of your bones
-        this.ANIMATABLE_PARTS = new AnimatableParts() 
-            .register("Body", this.body)
-            .register("Head", this.head)
-            .register("Cannon", this.cannon);
+        // The identifiers must exactly match the names of your bones in the animation data
+        this.ANIMATABLE_PARTS.register("example", your_bone)...
     }
 
     @Override
@@ -317,7 +307,7 @@ public class ExampleTurretModel extends ETurretModel<YourTurret> {
     // bodyParts() and createBodyLayer() follow standard vanilla/Forge practices...
 }
 ```
-
+These are the inheritable parts:
 * **`body`:** Remains completely static, acting as the fixed base of the structure.
 * **`head`:** Dynamically handles the horizontal rotation (**Yaw**), allowing a full 360-degree tracking field.
 * **`cannon`:** Dynamically handles the vertical rotation (**Pitch**), allowing the barrel to tilt up and down.
